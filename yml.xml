@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="20261222T15:00:00">
+<yml_catalog date="20261223T15:00:00">
       <shop>
         <name>www.example.ru</name>
         <company>www.example.ru</company>
@@ -9,16 +9,16 @@
             <currency id="RUR" rate="1"/>
         </currencies>
         <categories>
-          <category id="2026122201">Категория 2026122201</category>
+          <category id="2026122301">Категория 2026122301</category>
         </categories>
         <offers>
-          <offer id="20261222" available="true">
-                  <url>http://www.example.ru/goods/20261222</url>
+          <offer id="20261223" available="true">
+                  <url>http://www.example.ru/goods/20261223</url>
                   <price>100</price>
-                  <categoryId>2026122201</categoryId>
-                  <picture>http://www.example.ru/pictures/20261222</picture>
-                  <name>Товар 20261222</name>
-                  <vendor>20261222 2026122201</vendor>
+                  <categoryId>2026122301</categoryId>
+                  <picture>http://www.example.ru/pictures/20261223</picture>
+                  <name>Товар 20261223</name>
+                  <vendor>20261223 2026122301</vendor>
                   </offer>
         </offers>
       </shop>
